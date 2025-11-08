@@ -1,0 +1,22 @@
+body {
+    font-family: 'B612 Mono', monospace;
+
+   header { 
+    background-color: white;
+    color: black;
+    strong {color: #DD3745;}
+    }
+
+    main {
+        h2 {color: black;}
+        p {color: black;}
+     }
+
+    footer {
+    button {background-color: #DD3745; border-radius: 7px;}
+    a {color: white;}
+    }
+
+}
+
+

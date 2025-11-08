@@ -1,0 +1,23 @@
+body {
+    font-family: 'B612 Mono', monospace;
+    background-color: #DA6C6C;
+    color: #EAEBD0;
+
+   header {
+    color: whitesmoke;
+    strong {color:#AF3E3E;}
+    }
+
+    main {
+        .container {text-align: center;}
+        img {border-radius: 10px;}
+    }
+
+    footer {
+    h2 {color:  #EAEBD0;}
+    h3 {color:  #EAEBD0;}
+    button {background-color: #EAEBD0; border-radius: 7px;}
+    a {font-family: 'B612 Mono', monospace; color: #AF3E3E;}
+    }
+
+}
